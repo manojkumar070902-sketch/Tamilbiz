@@ -1,0 +1,6 @@
+{
+  "name": "TamilBiz",
+  "description": "Your Business. Your Language. Your Marketing. AI marketing SaaS platform for small and medium businesses in Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
